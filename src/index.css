@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-950: #061326;
+  --color-navy-900: #0b1f3a;
+  --color-navy-800: #132d52;
+  --color-navy-700: #1d4073;
+  --color-saffron-600: #d97706;
+  --color-saffron-50: #fffbeb;
+  --color-india-green-700: #15803d;
+  --color-india-green-50: #f0fdf4;
+}
+
+html {
+  scroll-behavior: smooth;
+}
