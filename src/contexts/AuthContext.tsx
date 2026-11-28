@@ -95,12 +95,15 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       const nextUser = session?.user ?? null
       setUser(nextUser)
       if (nextUser) {
-        void loadProfile(nextUser.id)
+        setLoading(true)
+        void loadProfile(nextUser.id).finally(() => {
+          if (isMounted) setLoading(false)
+        })
       } else {
         setProfile(null)
         setError(null)
+        setLoading(false)
       }
-      setLoading(false)
     })
 
     return () => {
